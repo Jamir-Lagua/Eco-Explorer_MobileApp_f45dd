@@ -1,0 +1,14 @@
+import { useState, useEffect } from 'react';
+
+export const useHasHydrated = () => {
+  const [hasHydrated, setHasHydrated] = useState(false);
+
+  useEffect(() => {
+    const frame = requestAnimationFrame(() => {
+      setHasHydrated(true);
+    });
+    return () => cancelAnimationFrame(frame);
+  }, []);
+
+  return hasHydrated;
+};

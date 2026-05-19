@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "752596500158",
+    "project_id": "eco-explore-f45dd",
+    "storage_bucket": "eco-explore-f45dd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:752596500158:android:8314ecd6c24cb9f484e8ef",
+        "android_client_info": {
+          "package_name": "com.jamir.ecoexplore"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "752596500158-u9mlrtr3neeadif5fh3gha5jpu52vi6j.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2EyautfTTsbOTgM-Pqa0n832bFlF5Xbw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "752596500158-u9mlrtr3neeadif5fh3gha5jpu52vi6j.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

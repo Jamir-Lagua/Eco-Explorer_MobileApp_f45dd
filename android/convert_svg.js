@@ -1,0 +1,1 @@
+﻿const sharp = require('sharp'); const path = 'app/build/intermediates/assets/debug/mergeDebugAssets/public/file.svg'; sharp(path).resize(512, 512).png().toFile('../public/logo.png').then(() => console.log('Success')).catch(err => { console.error(err); process.exit(1); });
